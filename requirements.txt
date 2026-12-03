@@ -1,0 +1,16 @@
+functions-framework==3.*
+google-cloud-storage
+google-auth
+google-auth-oauthlib
+google-api-python-client
+pyspark
+pandas
+pandas-gbq>=0.26.1
+python-dateutil
+gspread
+gspread-dataframe
+numpy
+google-cloud-bigquery
+openpyxl
+pyarrow
+db-dtypes
